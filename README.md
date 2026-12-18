@@ -8,7 +8,7 @@
 
 I build React and TypeScript interfaces for complex B2B workflows and stay hands-on from the first working screen through testing and release.
 
-**[▶ Try the demo](https://dzianisboika.github.io/email-promo-game/)** · [Explore the code](https://github.com/DzianisBoika/email-promo-game) · [LinkedIn](https://www.linkedin.com/in/denisboika/)
+**[▶ Try the demo](https://dzianisboika.github.io/email-promo-game/)** · [Explore the code](https://github.com/DzianisBoika/email-promo-game) · [Portfolio (RU / EN)](https://dzianisboika.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/denisboika/)
 
 ## Selected work
 
