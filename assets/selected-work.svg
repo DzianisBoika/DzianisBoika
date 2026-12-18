@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="132" viewBox="0 0 760 132">
+  <rect x="1" y="1" width="758" height="130" rx="8" fill="#f3f5ff" stroke="#d4ddf8"/>
+  <path fill="#2144d1" d="M14 15h3v19h-3zM390 15h3v19h-3z"/>
+  <path stroke="#b7c1ed" stroke-dasharray="3 5" d="M380 16v100"/>
+  <g fill="#17254d" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="24" y="34" font-size="16" letter-spacing="1.7">01 / FARM OPERATIONS</text>
+    <text x="400" y="34" font-size="16" letter-spacing="1.7">02 / DESIGN SYSTEM</text>
+  </g>
+  <g fill="none" stroke="#2144d1" stroke-width="2.5">
+    <path d="M74 76h62m-7-6 7 6-7 6m63-6h65m-7-6 7 6-7 6"/>
+    <rect x="36" y="61" width="32" height="31" rx="3"/>
+    <path d="M36 70h32m-32 10h32m-16-10v22"/>
+    <rect x="146" y="60" width="36" height="33" rx="6"/>
+    <path d="M154 70h20m-20 6h20m-20 6h13"/>
+    <rect x="269" y="60" width="41" height="34" rx="4"/>
+    <path d="m275 70 3 3 5-6m-8 15 3 3 5-6m6-7h14m-14 11h14"/>
+    <path d="M557 76h24m-7-6 7 6-7 6"/>
+    <rect x="403" y="57" width="147" height="37" rx="5"/>
+    <rect x="587" y="57" width="142" height="37" rx="5"/>
+  </g>
+  <g fill="#17254d" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="16">
+    <text x="34" y="113">Excel</text>
+    <text x="138" y="113">DelPro</text>
+    <text x="266" y="113">Tasks</text>
+    <text x="414" y="81">80+ components</text>
+    <text x="601" y="81">Ant Design 6</text>
+  </g>
+</svg>

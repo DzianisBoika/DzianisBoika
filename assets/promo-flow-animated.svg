@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="308" viewBox="0 0 840 308" role="img" aria-labelledby="t d">
+<title id="t">Email Promo Game: illustrated flow</title>
+<desc id="d">Open a gift, spin the reel once, reveal a discount. This is an illustration, not a screen recording.</desc>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#293d7c" opacity=".6"/></pattern></defs>
+<rect width="840" height="308" rx="14" fill="#121d4a"/>
+<rect width="840" height="308" rx="14" fill="url(#grid)"/>
+<path d="M24 49H816" stroke="#5d73bf"/>
+<g fill="#e1e9ff" font-family="Arial, Helvetica, sans-serif" font-weight="700">
+<text x="24" y="34" font-size="24" letter-spacing="2">ILLUSTRATED FLOW</text>
+<text x="816" y="34" text-anchor="end" font-size="20" letter-spacing="2">01 / 03</text>
+</g>
+<g fill="#182761" stroke="#5d73bf">
+<rect x="24" y="66" width="248" height="217" rx="9"/>
+<rect x="296" y="66" width="248" height="217" rx="9"/>
+<rect x="568" y="66" width="248" height="217" rx="9"/>
+</g>
+<g fill="none" stroke="#f6ca7e" stroke-width="3">
+<path d="M275 167h16m-7-6 7 6-7 6m263-6h16m-7-6 7 6-7 6"/>
+</g>
+<g fill="#95adff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">
+<text x="44" y="103">01</text><text x="316" y="103">02</text><text x="588" y="103">03</text>
+</g>
+<g>
+<rect x="101" y="153" width="94" height="63" rx="8" fill="#5677f8"/><path d="M148 153v63" stroke="#f6ca7e" stroke-width="13"/>
+<g><rect x="93" y="136" width="110" height="20" rx="5" fill="#88a0ff"/><path d="M148 135c-46-5-27-50 0-5 27-45 46 0 0 5zm0 2v19" stroke="#f6ca7e" stroke-width="8" fill="none" stroke-linecap="round"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -15;0 0" dur=".72s" begin=".35s" repeatCount="1"/></g>
+</g>
+<g>
+<rect x="325" y="126" width="190" height="87" rx="12" fill="#293d7c"/>
+<g fill="#3a52a4"><rect x="336" y="143" width="48" height="52" rx="6"/><rect x="456" y="143" width="48" height="52" rx="6"/></g>
+<rect x="391" y="141" width="58" height="56" rx="7" fill="#f3f5ff" stroke="#f6ca7e" stroke-width="4"/>
+<g fill="#a5bbff" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="middle"><text x="360" y="179">%</text><text x="480" y="179">%</text></g>
+<g text-anchor="middle" fill="#253b8c" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700"><text x="420" y="180">%</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 8;0 -9;0 6;0 0" dur="1.55s" begin="1.2s" repeatCount="1"/></g>
+</g>
+<g><rect x="623" y="134" width="138" height="72" rx="10" fill="#f6ca7e"/><path d="M728 135v70" stroke="#695746" stroke-width="2" stroke-dasharray="4 5"/><path d="m735 171 6 6 12-15" fill="none" stroke="#17254d" stroke-width="3"/><text x="675" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#17254d">%</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur=".9s" begin="3.15s" repeatCount="1"/></g>
+<g fill="#f3f5ff" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" text-anchor="middle">
+<text x="148" y="255">Open gift</text><text x="420" y="255">Spin once</text><text x="692" y="255">Reveal offer</text>
+</g>
+</svg>
