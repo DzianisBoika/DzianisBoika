@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="t d">
+<title id="t">Denis Boiko</title>
+<desc id="d">Frontend engineering and technical delivery. Three cobalt interface layers align into a single stack.</desc>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7186bd" stroke-opacity=".20"/></pattern>
+<clipPath id="frame"><rect x="1" y="1" width="958" height="318" rx="18"/></clipPath>
+<clipPath id="type"><rect x="35" y="70" width="475" height="178"/></clipPath>
+<linearGradient id="top" x2="0" y2="100%"><stop stop-color="#657dff"/><stop offset="1" stop-color="#3957ee"/></linearGradient>
+<linearGradient id="ray"><stop stop-color="#b5c5ff" stop-opacity="0"/><stop offset=".5" stop-color="#e6eeff" stop-opacity=".85"/><stop offset="1" stop-color="#b5c5ff" stop-opacity="0"/></linearGradient>
+<style>.ray,.ping{display:none}</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="320" fill="#111934"/><path d="M455 0H960V320H377Z" fill="#172247"/><rect x="478" width="482" height="320" fill="url(#grid)" opacity=".7"/>
+<path d="M505 38H923M505 282H923M521 25V294M913 25V294" fill="none" stroke="#7894d4" stroke-opacity=".24" stroke-dasharray="3 5"/>
+<path d="M514 38h14m-7-7v14m385-7h14m-7-7v14M514 282h14m-7-7v14m385-7h14m-7-7v14" fill="none" stroke="#9eb1e5" stroke-opacity=".47"/>
+<rect x="38" y="40" width="12" height="12" rx="2" fill="#99adff"/><text x="60" y="50" fill="#bdc9f0" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="3">ENGINEERING PROFILE</text>
+<g clip-path="url(#type)" fill="#f3f6ff" font-family="Segoe UI,Arial,sans-serif" font-weight="800" font-size="88" letter-spacing="-6">
+<text class="n1" x="35" y="153">DENIS</text><text class="n2" x="35" y="233">BOIKO</text></g>
+<path d="M39 255H411" stroke="#92a9f6" stroke-opacity=".46"/><text x="38" y="281" fill="#dbe4ff" font-size="17" font-weight="600" font-family="Segoe UI,Arial,sans-serif">Frontend engineering / Technical delivery</text>
+<path d="M548 200l188-75 158 65-187 77Z" fill="#070e26" opacity=".58"/>
+<g class="layer1"><path d="M548 172l187-72 153 65v19l-186 75-154-67Z" fill="#203577" stroke="#7594ee"/><path d="M548 172l187-72 153 65-186 74Z" fill="#304eab" stroke="#7d9eff"/><path d="M548 172l154 67v20l-154-67Z" fill="#2a449b"/><path d="M583 181l93 40m22 10 5 2m4 14 149-60" stroke="#9bb6ff" stroke-opacity=".55" fill="none"/></g>
+<g class="layer2"><path d="M564 140l173-66 136 59v18l-173 69-136-59Z" fill="#263e90" stroke="#9ab1ff"/><path d="M564 140l173-66 136 59-173 68Z" fill="#4a68d8" stroke="#b3c4ff"/><path d="M596 145l111-42 32 14-111 42Zm51 23 111-43 32 14-111 44Zm58 19 105-41 22 9-105 43Z" fill="#253b90" fill-opacity=".72"/><path d="M564 140l136 61v19l-136-59Z" fill="#3654b9"/></g>
+<g class="layer3"><path d="M588 106l154-59 115 51v17l-154 61-115-50Z" fill="#2344c5" stroke="#9db0ff"/><path d="M588 106l154-59 115 51-154 62Z" fill="url(#top)" stroke="#d3ddff"/><path d="M588 106l115 54v16l-115-50Z" fill="#3956d6"/>
+<g transform="matrix(.92 -.355 .73 .32 617 104)"><rect width="139" height="106" rx="5" fill="#e1e9ff"/><path d="M0 18h139M31 18v88" fill="none" stroke="#9ab0f9" stroke-width="2"/><circle cx="10" cy="9" r="2.4" fill="#304ee8"/><circle cx="19" cy="9" r="2.4" fill="#5370ee"/><circle cx="28" cy="9" r="2.4" fill="#798eeb"/><path d="M7 30h16m-16 10h13m-13 10h16" stroke="#607cec" stroke-width="3"/><rect x="40" y="25" width="91" height="35" rx="2" fill="#2648db"/><path d="M49 49l13-8 12 4 14-12 15 7 19-9" fill="none" stroke="#e3eaff" stroke-width="3"/><rect x="40" y="67" width="42" height="28" rx="2" fill="#a4b8ff"/><rect x="88" y="67" width="43" height="28" rx="2" fill="#b9c9ff"/><path d="M48 77h24m-24 8h17m48-5h10m-18 7h18" stroke="#4869df" stroke-width="3"/></g>
+<path class="ray" d="M692 62l32-12 127 54-34 14Z" fill="url(#ray)"/>
+</g>
+<path d="M824 235h34l37-15M584 228h-26l-18-9" stroke="#7899ff" stroke-opacity=".8" fill="none"/><circle cx="824" cy="235" r="3" fill="#aebfff"/><circle class="ping" cx="824" cy="235" r="12" fill="none" stroke="#9db7ff" stroke-width="1.5"/>
+<path d="M37 298H923" stroke="#223565"/><path d="M38 298h72" stroke="#5279ff" stroke-width="2"/>
+</g><rect x="1" y="1" width="958" height="318" rx="18" fill="none" stroke="#526cae" stroke-opacity=".7"/>
+</svg>
