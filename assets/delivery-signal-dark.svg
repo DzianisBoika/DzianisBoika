@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="320" viewBox="0 0 1040 320" role="img" aria-labelledby="title description">
+<title id="title">From brief to release</title><desc id="description">An engineering signal travels from brief through build and checks to release.</desc>
+<style>
+.signal{opacity:0;animation:travel 4s cubic-bezier(.26,.64,.34,1) .18s 1 both}.progress{stroke-dasharray:348;stroke-dashoffset:348;animation:draw 4s cubic-bezier(.26,.64,.34,1) .18s 1 both}.finish{animation:arrive 4s ease .18s 1 both;transform-origin:922px 181px}
+@keyframes travel{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(348px);opacity:0}}@keyframes draw{to{stroke-dashoffset:0}}@keyframes arrive{0%,88%{opacity:.55}94%{opacity:1;transform:scale(1.3)}100%{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.signal,.progress,.finish{animation:none}.signal{display:none}.progress{stroke-dashoffset:0}}
+</style>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#2b3955" stroke-width="1"/></pattern><clipPath id="frame"><rect x="1" y="1" width="1038" height="318" rx="18"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1040" height="320" fill="#101829"/><rect x="520" width="520" height="320" fill="#121e35"/><rect x="520" width="520" height="320" fill="url(#grid)" opacity=".75"/><path d="M520 0V320M0 250H520" stroke="#2b3955"/><path d="M1009 36h-21m10 -10v20M550 285h-21m10 -10v20" stroke="#6478a3" stroke-width="1.5"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="16" letter-spacing="2"><text x="44" y="57" fill="#cbfa69">DB / ENGINEERING NOTES</text><text x="44" y="286" fill="#c5d2f3">REACT  /  TYPESCRIPT  /  B2B</text><text x="574" y="100" fill="#c5d2f3">DELIVERY SIGNAL</text></g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" font-weight="800" letter-spacing="-2.6" font-size="56"><text x="41" y="138" fill="#f3f6ff">From brief</text><text x="41" y="206" fill="#86a4ff">to release.</text></g>
+<path d="M574 181H922" stroke="#6478a3" stroke-width="3"/><path class="progress" d="M574 181H922" stroke="#cbfa69" stroke-width="3"/>
+<g stroke="#6478a3" stroke-width="2" fill="#121e35"><circle cx="574" cy="181" r="7"/><circle cx="690" cy="181" r="7"/><circle cx="806" cy="181" r="7"/></g>
+<g class="finish"><circle cx="922" cy="181" r="18" fill="none" stroke="#cbfa69" stroke-width="2"/><path d="m914 181 6 6 10-12" fill="none" stroke="#cbfa69" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle class="signal" cx="574" cy="181" r="6" fill="#cbfa69" stroke="#121e35" stroke-width="1.5"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#b7c4e6"><text x="574" y="229" text-anchor="middle">Brief</text><text x="690" y="229" text-anchor="middle">Build</text><text x="806" y="229" text-anchor="middle">Checks</text><text x="922" y="229" text-anchor="middle" fill="#cbfa69">Release</text></g></g><rect x="1" y="1" width="1038" height="318" rx="18" fill="none" stroke="#2b3955" stroke-width="2"/></svg>
